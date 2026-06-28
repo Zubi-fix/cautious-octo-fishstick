@@ -2,6 +2,8 @@
 
 import random
 
+import utils.transport
+import utils.session
 seed = b'DINOBONE'
 
 seed = int.from_bytes(seed, 'big', signed=False)
